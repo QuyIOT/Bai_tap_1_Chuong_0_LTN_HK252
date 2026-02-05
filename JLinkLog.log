@@ -1,0 +1,35 @@
+T3AB8 000:000.745   SEGGER J-Link V8.92 Log File
+T3AB8 000:000.991   DLL Compiled: Dec  3 2025 16:42:11
+T3AB8 000:001.001   Logging started @ 2026-01-29 08:17
+T3AB8 000:001.010   Process: C:\Users\Admin\.eclipse\com.renesas.platform_1328119999\DebugComp\RA\e2-server-gdb.exe
+T3AB8 000:001.025 - 1.018ms 
+T3AB8 000:001.046 JLINK_GetDLLVersion()
+T3AB8 000:001.054 - 0.010ms returns 89200
+T3AB8 000:004.512 JLINK_OpenEx(...)
+T3AB8 000:016.105   Firmware: J-Link OB-S124 compiled Oct 15 2019 BTL     
+T3AB8 000:016.619   Firmware: J-Link OB-S124 compiled Oct 15 2019 BTL     
+T3AB8 000:017.798   Looking for J-Link GUI Server exe at: C:\Users\Admin\.eclipse\com.renesas.platform_1328119999\DebugComp\RA\ARM\Segger_v8.92.0\JLinkGUIServer.exe
+T3AB8 000:017.979   Looking for J-Link GUI Server exe at: \JLinkGUIServer.exe
+T3AB8 000:321.914   Failed to connect to J-Link GUI Server.
+T3AB8 000:321.951   Updating firmware:  J-Link OB-S124 compiled Aug 13 2025 10:35:02
+T3AB8 000:321.985   Replacing firmware: J-Link OB-S124 compiled Oct 15 2019 BTL     
+T3AB8 000:322.235   Looking for J-Link GUI Server exe at: C:\Users\Admin\.eclipse\com.renesas.platform_1328119999\DebugComp\RA\ARM\Segger_v8.92.0\JLinkGUIServer.exe
+T3AB8 000:322.309   Looking for J-Link GUI Server exe at: \JLinkGUIServer.exe
+T3AB8 000:623.201   Failed to connect to J-Link GUI Server.
+T3AB8 002:475.562   Waiting for new firmware to boot
+T3AB8 017:498.074   
+  ***** Error: 
+T3AB8 017:498.122   Communication timed out: Requested 4 bytes, received 0 bytes !
+T3AB8 017:498.134   
+  ***** Error: 
+T3AB8 017:498.148   Could not read J-Link capabilities.
+T3AB8 017:498.258   
+  ***** Error: 
+T3AB8 017:498.272   Cannot connect to J-Link
+T3AB8 017:498.612 - 17494.098ms returns "Communication timed out: Requested 4 bytes, received 0 bytes !
+Could not read J-Link capabilities.
+Cannot connect to J-Link"
+T3AB8 022:923.228 JLINK_Close()
+T3AB8 022:934.426 - 11.195ms
+T3AB8 022:934.468   
+T3AB8 022:934.478   Closed
